@@ -1,13 +1,14 @@
 # Flutter_Calculator 
 
 **Nama:** Dimas Hammam Abdillah
+
 **NIM:** 221080200048
 
 ---
 
 ### Tampilan Aplikasi
 
-![Tampilan Kalkulator]()
+![Tampilan Kalkulator](Screenshot 2025-11-24 220917.png)
 
 ---
 

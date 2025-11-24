@@ -1,6 +1,15 @@
-# flutter_application_calculator
+# Flutter_Calculator 
 
-A new Flutter project.
+**Nama:** Dimas Hammam Abdillah
+**NIM:** 221080200048
+
+---
+
+### Tampilan Aplikasi
+
+![Tampilan Kalkulator]()
+
+---
 
 ## Getting Started
 

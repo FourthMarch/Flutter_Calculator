@@ -8,7 +8,7 @@
 
 ### Tampilan Aplikasi
 
-![Tampilan Kalkulator](Screenshot 2025-11-24 220917.png)
+![Tampilan Kalkulator](https://github.com/FourthMarch/Flutter_Calculator/blob/main/Screenshot%202025-11-24%20220917.png)
 
 ---
 
